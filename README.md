@@ -46,3 +46,9 @@ Builder SHA-256 `f5dc3689e14a979ef7c682874bc6081ab4502f6ff52039d2f4a4ed03615748b
 | [achievements.md](docs/achievements.md) | Unlock conditions, points, popup and memory card format |
 | [performance.md](docs/performance.md) | Timing boundaries, capture indices and frame accounting |
 | [testing.md](docs/testing.md) | File checks, test coverage, hardware results and visual checks |
+
+## Runtime source
+
+[hooks/](hooks/) contains the C and MIPS code that runs on the PlayStation. [patches/](patches/) contains assembly listings for 39 edits to the executable and five overlays. The [source guide](patches/README.md) maps the files to the game and explains how to inspect a patch.
+
+The Python build tools and shared libraries remain private until pepa-tools is public. Use the [browser builder](https://pepasjc.github.io/kof96-ps1/) to patch a disc.
