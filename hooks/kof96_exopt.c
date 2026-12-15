@@ -152,8 +152,8 @@ static void ex_page(void *obj) {
     int items = ACH_PRESENT ? 4 : 3;
     cv_clear();
     put(0, 1, "EX OPTIONS");
-    put(0, 23, "BUILD");
-    put(0, 29, "1.0");
+    put(0, 21, "BUILD");
+    put(0, 27, "1.0.1");
     put(2, 3, "ARCADE FRAMES");
     put(2, 20, g_arcade_frames_off ? "OFF" : "ON");
     put(3, 3, "BG TEAMMATES");

@@ -1,10 +1,10 @@
-# The King of Fighters ’96 Restored 1.0
+# The King of Fighters ’96 Restored 1.0.1
 
 This patch restores arcade animation and shortens loading on the Japanese PlayStation port. One disc supports both 2 MB and 8 MB. [Official trailer](https://youtu.be/CFdI_auMHZ4)
 
 ## How to patch
 
-1. [Open the builder](https://pepasjc.github.io/kof96-ps1/) or [download KOF96-Restored-v1.0.html](https://github.com/pepasjc/kof96-ps1/releases/download/v1.0/KOF96-Restored-v1.0.html) and open it in a desktop browser. The downloaded page works offline. Both inputs stay on your computer.
+1. [Open the builder](https://pepasjc.github.io/kof96-ps1/) or [download KOF96-Restored-v1.0.1.html](https://github.com/pepasjc/kof96-ps1/releases/download/v1.0.1/KOF96-Restored-v1.0.1.html) and open it in a desktop browser. The downloaded page works offline. Both inputs stay on your computer.
 2. Select the Japanese PlayStation disc (SLPS-00834, Redump). For the arcade input, choose either the parent set `kof96.zip` or the NeoSD image `kof96.neo`. Leave the ZIP compressed. The builder checks both program ROMs and all eight graphics ROMs.
 3. Download and extract the ZIP. It contains the patched BIN and its CUE. Keep both filenames unchanged.
 
@@ -24,13 +24,13 @@ This patch restores arcade animation and shortens loading on the Japanese PlaySt
 | BIN | SHA-1 |
 | --- | --- |
 | King of Fighters '96, The (Japan, Asia) (Track 01) | `b95eef854a98c028ef338d069010d71b3081dc17` |
-| King of Fighters '96, The (Japan, Asia) (Track 01) [Restored v1.0] | `673efc3e9a2e4f9460bb103afb407f8bfc2a749f` |
+| King of Fighters '96, The (Japan, Asia) (Track 01) [Restored v1.0.1] | `546408c054eda3113e43ee9d6e53bec6e1887c54` |
 | King of Fighters '96, The (Japan, Asia) | `d3451985752eb5a5cd541e1724f73ae92578d613` |
-| King of Fighters '96, The (Japan, Asia) [Restored v1.0] | `9fc54222bfe99425de8a425e134fc1c296cefd68` |
+| King of Fighters '96, The (Japan, Asia) [Restored v1.0.1] | `1f8032be0f11442ebcdbba204b25e007136278e0` |
 
-Builder SHA-256 `f5dc3689e14a979ef7c682874bc6081ab4502f6ff52039d2f4a4ed03615748b6`
+Builder SHA-256 `dfe0f089bc5bb92d9038017664fd34e0d5580f47f6a0e678b3a55c5efc13804b`
 
-[Disc setup and troubleshooting](SETUP.md) · [Release notes](RELEASE_NOTES.md) · [Changes in 1.0](CHANGELOG.md)
+[Disc setup and troubleshooting](SETUP.md) · [Release notes](RELEASE_NOTES.md) · [Changes in 1.0.1](CHANGELOG.md)
 
 ## Documentation
 

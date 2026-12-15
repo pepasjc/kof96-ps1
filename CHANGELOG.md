@@ -1,5 +1,9 @@
 # The King of Fighters ’96 Restored
 
+## 1.0.1 · December 15, 2026
+
+- Goenitz's close-range desperation move drew grey vertical streaks over the tornado. Two of its restored arcade frames were 240 rows tall, one more than the PlayStation texture page can hold. Those frames now use 239 rows. Four unused frames of the same height for Mature and Vice were trimmed as well.
+
 ## 1.0 · December 15, 2026
 
 First release for the Japanese PlayStation disc, SLPS-00834.
